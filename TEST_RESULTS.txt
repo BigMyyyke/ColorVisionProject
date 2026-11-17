@@ -1,0 +1,15 @@
+Test #1
+Color 1: 100, 100, 100
+Color 2: 100, 100, 100
+Result: These colors are the same.
+
+Test #2
+Color 1: 200, 0, 40
+Color 2: 0, 200, 40
+Result: These colors may be difficult to distinguish.
+
+Test #3
+Color 1: 255, 109, 180
+Color 2: 200, 39, 156
+Result: These colors may be easier to distinguish.
+
