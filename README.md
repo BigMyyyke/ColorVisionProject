@@ -15,6 +15,11 @@ and outputs them into a text file for the user to review. it
 also uses functions, vectors, and arrays to allow for those
 capabilities as well as a reusable colorlist during the program.
 
+**version 3.0 Updates**
+
+The program now includes a class for the color instead of a struct.
+The program also offers a menu screen that allows you to check all
+the current tests that have been ran.
 ## Developer
 
 Michael Peccorini

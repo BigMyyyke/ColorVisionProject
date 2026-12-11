@@ -1,13 +1,9 @@
 #include <iostream>
 #include <vector>
 #include <string>
-using namespace std;
+#include "color.h"
 
-struct Color{
-    int rAmount;
-    int gAmount;
-    int bAmount;
-};
+using namespace std;
 
 int rangeCheck(int number)
 {
@@ -63,9 +59,7 @@ Color loadColor(int& load, int save, vector<Color> colorList, vector<string> nam
                 }
             }
             else{
-                color.rAmount = 0;
-                color.gAmount = 0;
-                color.bAmount = 0;
+                color.setColor(0, 0, 0);
             }
 
         }
